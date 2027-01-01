@@ -6,6 +6,8 @@ Sada means “echo” in Arabic. You choose where your audio goes. Connect Googl
 
 [Build and run](#build-and-run) · [Provider guide](docs/usage.md) · [Privacy](#privacy) · [Contribute](CONTRIBUTING.md) · [MIT license](LICENSE)
 
+![Sada home screen showing the Control + Option shortcut, sample dictations, and usage statistics](docs/sada.png)
+
 ## Build and run
 
 You'll need macOS 14 or later and Xcode 16 or later with Swift 6. No API key is needed to build or run the default tests.
